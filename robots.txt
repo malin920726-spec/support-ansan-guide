@@ -1,0 +1,33 @@
+# 스포츠 컨디셔닝 서폿 안산점 공식 Q&A 웹 허브
+User-agent: *
+Allow: /
+
+# AI 검색·크롤러 명시 허용
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://malin920726-spec.github.io/support-ansan-guide/sitemap.xml
